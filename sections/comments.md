@@ -28,3 +28,5 @@ func oldImplementation() {
 }
 */
 ```
+
+See the official guide on doc comments for variables: [Go Doc Comments – Variables](https://go.dev/doc/comment#var)
