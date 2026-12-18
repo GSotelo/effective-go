@@ -28,15 +28,3 @@ func main() {
     fmt.Println("Hello, World!")
 }
 ```
-
-### Folder names for package main
-
-Hyphens are fine in the folder name of a `package main` (for example, `cmd/hello-world`) because a `main` package is never imported. If you later make a folder that other code imports (a library package), name it in lowercase with no hyphens or underscores, like `stringutil`. The `package` line inside should match the folder name.
-
-```go
-// Folder: cmd/hello-world  -> fine, never imported
-package main
-
-// Folder: stringutil       -> imported as "example.com/project/stringutil"
-package stringutil
-```

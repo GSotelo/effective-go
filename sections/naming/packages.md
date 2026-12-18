@@ -25,6 +25,18 @@ If your package lives in `src/encoding/json`, the package name is `json`, not `e
 package gzip // not compress_gzip
 ```
 
+## Exception: package main folders
+
+Hyphens are fine in the folder name of a `package main` (for example, `cmd/hello-world`) because a `main` package is never imported. If you later make a folder that other code imports (a library package), name it in lowercase with no hyphens or underscores, like `stringutil`. The `package` line inside should match the folder name.
+
+```go
+// Folder: cmd/hello-world  -> fine, never imported
+package main
+
+// Folder: stringutil       -> imported as "example.com/project/stringutil"
+package stringutil
+```
+
 ## Avoid stuttering
 
 Don't repeat the package name in exported identifiers. Users already see the package prefix when calling your code.
